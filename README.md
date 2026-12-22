@@ -25,16 +25,25 @@ https://github.com/gniquil123/dsh-credits-meter-dist/releases/latest/download/la
 清单格式：
 
 ```json
-{ "version": "0.18.0", "publishedAt": "2026-12-22", "notes": "…",
-  "package": { "url": "https://…/dsh-credits-meter-0.18.0.tgz", "sha256": "…", "size": 50506 } }
+{ "version": "0.19.0", "publishedAt": "2026-12-22", "notes": "…",
+  "package": { "url": "https://…/dsh-credits-meter-0.19.0.tgz", "sha256": "…", "size": 55721 } }
 ```
+
+## 插件怎么检查更新
+
+1. 插件启动约 30 秒后读上面的 `latest.json`，之后每 6 小时查一次。
+2. 有新版本时 `/credits` 末尾会多一行提示。
+3. `/credits update` 看版本与更新说明；`/credits update --download` 下载安装包并核对大小与 SHA-256（通过才落盘），
+   然后打印解包和安装命令——安装最后一步仍需手动执行，重启桌面端后生效。
+
+下载只走 https；清单和安装包对不上就不下载。
 
 ## 手动安装
 
 1. 从最新 Release 下载 `dsh-credits-meter-X.Y.Z.tgz` 并解包：
 
    ```sh
-   tar -xzf dsh-credits-meter-0.18.0.tgz
+   tar -xzf dsh-credits-meter-0.19.0.tgz
    ```
 
 2. 用 DeepSeek Harness 自带的插件命令装进 desktop profile，装完重启桌面端：
